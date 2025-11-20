@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qubit Chain - Lightning Network Route Optimization Service</title>
+    <meta name="description" content="Advanced Lightning Network route optimization powered by quantum-inspired annealing algorithms. Optimize payment paths with minimal fees and latency.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="#home" class="logo">
+                    <span class="logo-icon">⚛️</span>
+                    <span class="logo-text">Qubit Chain</span>
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="#overview">Overview</a></li>
+                    <li><a href="#background">Background</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#usage">Usage</a></li>
+                    <li><a href="#deployment">Deployment</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Qubit Chain
+                </h1>
+                <p class="hero-subtitle">
+                    Lightning Network Route Optimization Service<br>
+                    Powered by Quantum-Inspired Annealing Algorithms
+                </p>
+                <p class="hero-description">
+                    Find the most efficient payment paths through the Lightning Network while minimizing fees, latency, and hop count. Built with cutting-edge optimization techniques and blockchain-based transaction recording.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#usage" class="btn btn-primary">Get Started</a>
+                    <a href="https://github.com/yourusername/qubit-chain" class="btn btn-secondary" target="_blank">View on GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section id="overview" class="section">
+        <div class="container">
+            <h2 class="section-title">What is Qubit Chain?</h2>
+            <div class="content-grid">
+                <div class="content-card">
+                    <div class="card-icon">🔍</div>
+                    <h3>Route Optimization</h3>
+                    <p>Qubit Chain analyzes Lightning Network topology and uses advanced optimization algorithms to find optimal paths between source and destination nodes, considering fees, latency, and hop count simultaneously.</p>
+                </div>
+                <div class="content-card">
+                    <div class="card-icon">💰</div>
+                    <h3>Blockchain Payments</h3>
+                    <p>Users pay for optimization requests using BSC20 tokens on Binance Smart Chain, creating a sustainable economic model that prevents spam and aligns incentives.</p>
+                </div>
+                <div class="content-card">
+                    <div class="card-icon">⛓️</div>
+                    <h3>Immutable Recording</h3>
+                    <p>Every successful optimization is recorded as a transaction on Qubit Chain—a Python-based blockchain that provides transparency and an auditable ledger of all optimizations.</p>
+                </div>
+                <div class="content-card">
+                    <div class="card-icon">🚀</div>
+                    <h3>Future-Proof</h3>
+                    <p>Designed for extensibility, the mock annealing optimizer can be seamlessly replaced with real quantum annealing hardware from providers like Fixstars Amplify, Toshiba SQBM, or Fujitsu Digital Annealer.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Background Knowledge Section -->
+    <section id="background" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Background Knowledge</h2>
+            
+            <div class="knowledge-section">
+                <div class="knowledge-card">
+                    <h3 class="knowledge-title">The Lightning Network</h3>
+                    <p>The Lightning Network is a second-layer payment protocol built on top of Bitcoin (and other blockchains) that enables instant, low-cost transactions. It operates as a network of payment channels, allowing users to send payments through multiple hops without recording every transaction on the blockchain.</p>
+                    <p><strong>The Challenge:</strong> As the network grows, finding optimal routes becomes increasingly complex. Traditional routing algorithms may select paths with higher fees or longer latencies, leading to suboptimal user experiences and increased costs.</p>
+                </div>
+
+                <div class="knowledge-card">
+                    <h3 class="knowledge-title">Route Optimization Problem</h3>
+                    <p>Finding the best path through the Lightning Network involves solving a multi-objective optimization problem:</p>
+                    <ul class="feature-list">
+                        <li><strong>Minimize total fees</strong> - Reduce the cumulative fees paid across all hops</li>
+                        <li><strong>Minimize hop count</strong> - Reduce the number of intermediate nodes</li>
+                        <li><strong>Minimize latency</strong> - Reduce the time for payment confirmation</li>
+                        <li><strong>Respect capacity constraints</strong> - Ensure each channel can handle the payment amount</li>
+                    </ul>
+                    <p>This is a computationally challenging problem, especially as network size increases, making it an ideal candidate for advanced optimization techniques.</p>
+                </div>
+
+                <div class="knowledge-card">
+                    <h3 class="knowledge-title">Quantum Annealing</h3>
+                    <p>Quantum annealing is a quantum computing technique designed to find the global minimum of a given objective function. It's particularly effective for combinatorial optimization problems, which makes it suitable for route finding in complex networks.</p>
+                    <p><strong>Current Implementation:</strong> Qubit Chain uses a modified Dijkstra's algorithm that mimics annealing behavior. However, the architecture is designed to seamlessly integrate with real quantum annealers, enabling true quantum-accelerated optimization in the future.</p>
+                    <p>Providers offering quantum annealing services include:</p>
+                    <ul class="provider-list">
+                        <li><strong>Fixstars Amplify</strong> - Cloud-based quantum annealing service</li>
+                        <li><strong>Toshiba SQBM</strong> - Simulated Bifurcation Machine</li>
+                        <li><strong>Fujitsu Digital Annealer</strong> - CMOS-based digital annealing technology</li>
+                    </ul>
+                </div>
+
+                <div class="knowledge-card">
+                    <h3 class="knowledge-title">Blockchain Payment Verification</h3>
+                    <p>To ensure sustainable operation and prevent abuse, Qubit Chain requires users to pay a small fee in BSC20 tokens (tokens on Binance Smart Chain) before processing optimization requests.</p>
+                    <p>The system uses <code>web3.py</code> to:</p>
+                    <ul class="feature-list">
+                        <li>Connect to Binance Smart Chain via RPC</li>
+                        <li>Verify ERC20 Transfer events</li>
+                        <li>Confirm payment amount meets minimum threshold</li>
+                        <li>Extract sender address for transaction recording</li>
+                    </ul>
+                    <p>This creates a sustainable economic model where service providers are compensated for computational resources while users benefit from optimized routes.</p>
+                </div>
+
+                <div class="knowledge-card">
+                    <h3 class="knowledge-title">Qubit Chain Blockchain</h3>
+                    <p>Qubit Chain implements a simplified blockchain to record all optimization transactions immutably. Key features:</p>
+                    <ul class="feature-list">
+                        <li><strong>Proof of Work</strong> - Blocks are mined with a simple PoW algorithm (hash starting with "0000")</li>
+                        <li><strong>Transaction Model</strong> - Each optimization creates a transaction containing route data, fees, timestamps, and user information</li>
+                        <li><strong>Persistence</strong> - Blocks are stored in SQLite (development) or PostgreSQL (production)</li>
+                        <li><strong>Chain Integrity</strong> - Each block references the previous block's hash, ensuring immutability</li>
+                    </ul>
+                    <p>This provides transparency and allows anyone to audit the history of route optimizations performed by the service.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section">
+        <div class="container">
+            <h2 class="section-title">Key Features</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-number">01</div>
+                    <h3>Multi-Parameter Optimization</h3>
+                    <p>Simultaneously considers fees, hop count, and latency to find truly optimal routes, not just the cheapest or shortest path.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">02</div>
+                    <h3>Lightning Network Integration</h3>
+                    <p>Works with Lightning Network graph topology. Currently uses a mock graph, but designed to integrate with real LN nodes and gossip protocol.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">03</div>
+                    <h3>Blockchain Payment Verification</h3>
+                    <p>Automatic verification of BSC20 token payments on Binance Smart Chain before processing requests, ensuring sustainable operation.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">04</div>
+                    <h3>Blockchain Explorer</h3>
+                    <p>Built-in explorer to view all recorded optimizations and transactions, providing full transparency and auditability.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">05</div>
+                    <h3>Real-Time Job Tracking</h3>
+                    <p>Monitor optimization jobs from submission to completion, with detailed status updates and error messages if issues occur.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">06</div>
+                    <h3>Modern Web Interface</h3>
+                    <p>Clean, intuitive React-based UI for submitting requests, viewing results, and exploring the blockchain. No technical knowledge required.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <div class="workflow">
+                <div class="workflow-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Payment Submission</h3>
+                        <p>User sends BSC20 tokens to the project's designated BSC address and receives a transaction hash as proof of payment.</p>
+                    </div>
+                </div>
+                <div class="workflow-arrow">→</div>
+                <div class="workflow-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Request Submission</h3>
+                        <p>User submits a Lightning Network route optimization request through the web interface, including invoice details, payment amount, source/target nodes, and BSC transaction hash.</p>
+                    </div>
+                </div>
+                <div class="workflow-arrow">→</div>
+                <div class="workflow-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Payment Verification</h3>
+                        <p>Backend verifies the BSC20 payment transaction on Binance Smart Chain using web3.py, confirming payment amount and sender address.</p>
+                    </div>
+                </div>
+                <div class="workflow-arrow">→</div>
+                <div class="workflow-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Graph Analysis</h3>
+                        <p>System retrieves the current Lightning Network topology (graph structure with nodes, edges, capacities, fees, and latencies).</p>
+                    </div>
+                </div>
+                <div class="workflow-arrow">→</div>
+                <div class="workflow-step">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>Route Optimization</h3>
+                        <p>Advanced algorithms (currently mock annealing, designed for quantum annealers) find the optimal route considering multiple factors: α × fees + β × hops + γ × latency.</p>
+                    </div>
+                </div>
+                <div class="workflow-arrow">→</div>
+                <div class="workflow-step">
+                    <div class="step-number">6</div>
+                    <div class="step-content">
+                        <h3>Blockchain Recording</h3>
+                        <p>Successful optimization is recorded as a transaction on Qubit Chain blockchain, including route details, fees, timestamps, and user information.</p>
+                    </div>
+                </div>
+                <div class="workflow-arrow">→</div>
+                <div class="workflow-step">
+                    <div class="step-number">7</div>
+                    <div class="step-content">
+                        <h3>Result Delivery</h3>
+                        <p>User receives the optimized route (node sequence), total fees, and can explore the recorded transaction in the blockchain explorer.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Architecture Section -->
+    <section id="architecture" class="section">
+        <div class="container">
+            <h2 class="section-title">Technical Architecture</h2>
+            <div class="architecture-content">
+                <div class="architecture-diagram">
+                    <div class="arch-layer">
+                        <h4>Frontend Layer</h4>
+                        <p>React + TypeScript + Vite</p>
+                        <ul>
+                            <li>Route Optimization Form</li>
+                            <li>Job Status Tracker</li>
+                            <li>Blockchain Explorer</li>
+                        </ul>
+                    </div>
+                    <div class="arch-arrow">↓</div>
+                    <div class="arch-layer">
+                        <h4>API Layer</h4>
+                        <p>FastAPI REST API</p>
+                        <ul>
+                            <li>POST /api/optimize-route</li>
+                            <li>GET /api/jobs/{job_id}</li>
+                            <li>GET /api/blocks</li>
+                            <li>GET /api/config/public</li>
+                        </ul>
+                    </div>
+                    <div class="arch-arrow">↓</div>
+                    <div class="arch-layer">
+                        <h4>Service Layer</h4>
+                        <ul>
+                            <li>BSC Payment Verifier (web3.py)</li>
+                            <li>Lightning Router (graph topology)</li>
+                            <li>Annealer (route optimization)</li>
+                            <li>Job Orchestration</li>
+                        </ul>
+                    </div>
+                    <div class="arch-arrow">↓</div>
+                    <div class="arch-layer">
+                        <h4>Data Layer</h4>
+                        <ul>
+                            <li>SQLAlchemy ORM</li>
+                            <li>SQLite (dev) / PostgreSQL (prod)</li>
+                            <li>Qubit Chain Blockchain</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="directory-structure">
+                    <h3>Directory Structure</h3>
+                    <pre><code>qubit-chain/
+├── backend/
+│   ├── core/           # Blockchain & domain models
+│   ├── services/       # Business logic
+│   ├── main.py         # FastAPI app
+│   └── db.py           # Database
+├── frontend/
+│   ├── src/components/ # React UI components
+│   └── src/api.ts      # API client
+└── api/                # Vercel serverless wrapper</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Usage Section -->
+    <section id="usage" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Getting Started</h2>
+            
+            <div class="usage-section">
+                <h3>Prerequisites</h3>
+                <ul class="prereq-list">
+                    <li>Python 3.9+</li>
+                    <li>Node.js 18+</li>
+                    <li>npm or yarn</li>
+                </ul>
+
+                <h3>Backend Setup</h3>
+                <div class="code-block">
+                    <div class="code-header">
+                        <span>Terminal</span>
+                    </div>
+                    <pre><code># Navigate to backend directory
+cd backend
+
+# Create virtual environment
+python -m venv venv
+source venv/bin/activate  # Windows: venv\Scripts\activate
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Configure environment variables
+# Create .env file with:
+# BSC_RPC_URL=https://bsc-dataseed.binance.org/
+# BSC20_CONTRACT_ADDRESS=0x55d398326f99059fF775485246999027B3197955
+# PROJECT_BSC_RECEIVE_ADDRESS=0x1111111111111111111111111111111111111111
+# MIN_PAYMENT_AMOUNT=100000000000000000
+# DATABASE_URL=sqlite:///./qubit_chain.db
+
+# Start backend server
+uvicorn main:app --reload --host 0.0.0.0 --port 8000</code></pre>
+                </div>
+
+                <h3>Frontend Setup</h3>
+                <div class="code-block">
+                    <div class="code-header">
+                        <span>Terminal</span>
+                    </div>
+                    <pre><code># Navigate to frontend directory
+cd frontend
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev</code></pre>
+                </div>
+
+                <h3>Using the Application</h3>
+                <div class="usage-steps">
+                    <div class="usage-step">
+                        <h4>Step 1: Access the Web Interface</h4>
+                        <p>Open your browser and navigate to <code>http://localhost:5173</code></p>
+                    </div>
+                    <div class="usage-step">
+                        <h4>Step 2: Prepare BSC Payment (Optional for Demo)</h4>
+                        <p>For production use, send BSC20 tokens to the displayed address and copy the transaction hash. For demonstration purposes, you can use a dummy transaction hash.</p>
+                    </div>
+                    <div class="usage-step">
+                        <h4>Step 3: Submit Optimization Request</h4>
+                        <p>Fill in the form with:</p>
+                        <ul>
+                            <li><strong>LN Invoice:</strong> Lightning invoice string (placeholder works for demo)</li>
+                            <li><strong>Amount (sats):</strong> Payment amount in satoshis</li>
+                            <li><strong>Source Node:</strong> Starting node (A-H available in mock graph)</li>
+                            <li><strong>Target Node:</strong> Destination node</li>
+                            <li><strong>BSC Transaction Hash:</strong> Your BSC payment transaction hash</li>
+                        </ul>
+                        <p>Click "Optimize Route" to submit the request.</p>
+                    </div>
+                    <div class="usage-step">
+                        <h4>Step 4: View Results</h4>
+                        <p>The optimized route will be displayed, showing:</p>
+                        <ul>
+                            <li>Route path (e.g., A → B → D → G → H)</li>
+                            <li>Total fees in satoshis</li>
+                            <li>Job status (succeeded/failed)</li>
+                        </ul>
+                    </div>
+                    <div class="usage-step">
+                        <h4>Step 5: Explore Blockchain</h4>
+                        <p>Navigate to the "Blockchain Explorer" tab to view all recorded transactions, including your optimization result stored immutably on Qubit Chain.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deployment Section -->
+    <section id="deployment" class="section">
+        <div class="container">
+            <h2 class="section-title">Deployment</h2>
+            <div class="deployment-options">
+                <div class="deploy-option">
+                    <h3>Recommended: Vercel (Single Platform)</h3>
+                    <p>Deploy both frontend and backend together using Vercel Serverless Functions. This is the simplest deployment method with minimal configuration.</p>
+                    <div class="deploy-steps">
+                        <ol>
+                            <li>Push code to GitHub</li>
+                            <li>Connect repository to Vercel (vercel.com)</li>
+                            <li>Set Root Directory to <code>frontend</code></li>
+                            <li>Configure environment variables</li>
+                            <li>Deploy automatically</li>
+                        </ol>
+                    </div>
+                    <p class="deploy-note"><strong>Note:</strong> For production, consider adding Vercel Postgres for persistent database storage instead of SQLite.</p>
+                </div>
+
+                <div class="deploy-option">
+                    <h3>Alternative: Vercel + Railway</h3>
+                    <p>Deploy frontend on Vercel and backend on Railway. This provides more flexibility and eliminates execution time limits.</p>
+                    <div class="deploy-steps">
+                        <ol>
+                            <li>Deploy backend to Railway (railway.app)</li>
+                            <li>Set Root Directory to <code>backend</code></li>
+                            <li>Configure environment variables</li>
+                            <li>Deploy frontend to Vercel</li>
+                            <li>Set <code>VITE_API_URL</code> to Railway backend URL</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+
+            <div class="env-vars">
+                <h3>Required Environment Variables</h3>
+                <div class="code-block">
+                    <div class="code-header">
+                        <span>Environment Variables</span>
+                    </div>
+                    <pre><code>BSC_RPC_URL=https://bsc-dataseed.binance.org/
+BSC20_CONTRACT_ADDRESS=0x55d398326f99059fF775485246999027B3197955
+PROJECT_BSC_RECEIVE_ADDRESS=your_bsc_address
+MIN_PAYMENT_AMOUNT=100000000000000000
+DATABASE_URL=sqlite:///./qubit_chain.db  # or PostgreSQL URL for production</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Qubit Chain</h4>
+                    <p>Lightning Network route optimization powered by quantum-inspired algorithms.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="https://github.com/yourusername/qubit-chain">GitHub Repository</a></li>
+                        <li><a href="#documentation">Documentation</a></li>
+                        <li><a href="#api">API Reference</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Technologies</h4>
+                    <ul>
+                        <li>FastAPI</li>
+                        <li>React + TypeScript</li>
+                        <li>SQLAlchemy</li>
+                        <li>web3.py</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Qubit Chain. This is a prototype/demo project. Use at your own risk.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Navbar background on scroll
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
